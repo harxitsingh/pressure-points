@@ -4,7 +4,7 @@
 An interactive frontend experience exploring the invisible pressures students carry behind everyday smiles, academic expectations, deadlines, comparison, and the pressure to appear fine.
 
 🌐 **Live Demo:** [Explore Pressure Points](https://pressure-points.vercel.app/)
-
+  
 ---
 
 ## 📌 About the Project
